@@ -1,0 +1,21 @@
+# Terraform local state and backup files
+.terraform/
+terraform.tfstate
+terraform.tfstate.*
+crash.log
+*.tfvars
+*.tfvars.json
+*.backup
+
+# Sensitive or system files
+.terraform.lock.hcl
+
+# Editor/IDE files
+.vscode/
+.idea/
+.DS_Store
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
